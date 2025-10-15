@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+ @mixin back($bg-color:white,$area:"",$url:()){
+background-color: $bg-color;
+grid-area: $area;
+display: grid;
+grid-gap: 0.3rem;
+padding: 0.5rem 0.8rem;
+border-radius: 0.5rem;
+            }
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+
+
+    section{
+        height: 100%;
+        width: 100%;
+        display: flex;
+        gap: 0.3rem;
+        // padding: 0.5rem;
+
+        .main1{
+            height: 100%;
+            width: 50%;
+            background-color: lightblue;
+            @include back();
+            grid-template-columns: 0.4fr 0.4fr 0.4fr;
+            grid-template-rows: 0.3fr 1fr 0.7fr;
+            grid-template-areas: "pic1 pic2 pic3"
+                                 "pic4 pic4 pic4"
+                                 "pic5 pic5 pic5"
+            
+            
+            ;
+
+            #pic1{
+                @include back(rgb(132, 131, 131),pic1,());
+            }
+            #pic2{
+                @include back(rgb(22, 66, 82),pic2);
+            }
+            #pic3{
+                @include back(lightgray,pic3);
+            }
+            #pic4{
+                @include back(lightblue,pic4);
+            }
+            #pic5{
+                @include back(blue,pic5)
+            }
+        }
+        .main2{
+            height: 100%;
+            width: 50%;
+            background-color: lightcoral;
+            @include back();
+            grid-template-columns: 0.9fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            grid-template-areas: "fig1 fig2"
+                                 "fig1 fig3"
+            
+            ;
+
+            #fig1{
+                @include back(lightblue,fig1,);
+            }
+            #fig2{
+                @include back(lightgray,fig2);
+            }
+            #fig3{
+                @include back(rgb(192, 192, 104),fig3);
+            }
+        }
+    }
+}

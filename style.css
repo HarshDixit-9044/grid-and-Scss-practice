@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+main section {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  gap: 0.3rem;
+}
+main section .main1 {
+  height: 100%;
+  width: 50%;
+  background-color: lightblue;
+  background-color: white;
+  grid-area: "";
+  display: grid;
+  grid-gap: 0.3rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+  grid-template-columns: 0.4fr 0.4fr 0.4fr;
+  grid-template-rows: 0.3fr 1fr 0.7fr;
+  grid-template-areas: "pic1 pic2 pic3" "pic4 pic4 pic4" "pic5 pic5 pic5";
+}
+main section .main1 #pic1 {
+  background-color: rgb(132, 131, 131);
+  grid-area: pic1;
+  display: grid;
+  grid-gap: 0.3rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+}
+main section .main1 #pic2 {
+  background-color: rgb(22, 66, 82);
+  grid-area: pic2;
+  display: grid;
+  grid-gap: 0.3rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+}
+main section .main1 #pic3 {
+  background-color: lightgray;
+  grid-area: pic3;
+  display: grid;
+  grid-gap: 0.3rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+}
+main section .main1 #pic4 {
+  background-color: lightblue;
+  grid-area: pic4;
+  display: grid;
+  grid-gap: 0.3rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+}
+main section .main1 #pic5 {
+  background-color: blue;
+  grid-area: pic5;
+  display: grid;
+  grid-gap: 0.3rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+}
+main section .main2 {
+  height: 100%;
+  width: 50%;
+  background-color: lightcoral;
+  background-color: white;
+  grid-area: "";
+  display: grid;
+  grid-gap: 0.3rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+  grid-template-columns: 0.9fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-template-areas: "fig1 fig2" "fig1 fig3";
+}
+main section .main2 #fig1 {
+  background-color: lightblue;
+  grid-area: fig1;
+  display: grid;
+  grid-gap: 0.3rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+}
+main section .main2 #fig2 {
+  background-color: lightgray;
+  grid-area: fig2;
+  display: grid;
+  grid-gap: 0.3rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+}
+main section .main2 #fig3 {
+  background-color: rgb(192, 192, 104);
+  grid-area: fig3;
+  display: grid;
+  grid-gap: 0.3rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+}/*# sourceMappingURL=style.css.map */
